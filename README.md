@@ -8,7 +8,7 @@ brew tap manefunction/tap && brew trust manefunction/tap
 ```
 then: `brew install <formula>` to install the package.
 
------
+---
 
 Otherwise, to install w/o tapping:
 ```
