@@ -2,10 +2,18 @@
 
 ## How do I install these formulae?
 
-Add this tap to trusted with: `brew tap manefunction/tap && brew trust manefunction/tap`, then:
-`brew install <formula>` to install the package.
+Add this tap to trusted with:
+```
+brew tap manefunction/tap && brew trust manefunction/tap
+```
+then: `brew install <formula>` to install the package.
 
-Or just install w/o tapping: `brew install manefunction/tap/<formula>`.
+-----
+
+Otherwise, to install w/o tapping:
+```
+brew install manefunction/tap/<formula>
+```
 
 ## Available Formulae
 
