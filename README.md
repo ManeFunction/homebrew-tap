@@ -17,7 +17,7 @@ brew install manefunction/tap/<formula>
 
 ## Available Formulae
 
-- [lazyunity](https://github.com/ManeFuncion/lazyunity) - A lazy-style TUI alternative to Unity Hub. Built on top of the official Unity CLI.
+- [lazyunity](https://github.com/ManeFunction/lazyunity) - A lazy-style TUI alternative to Unity Hub. Built on top of the official Unity CLI.
 - [agent-plex](https://github.com/ManeFunction/agent-plex) - A CLI access to your Perplexity agent.
 - [romlm](https://github.com/ManeFunction/romlm) - Powerful ROMs manager for your retro-games library.
 - [flipshot](https://github.com/ManeFunction/flipshot) - Over USB native size screenshotter for Flipper Zero.
