@@ -8,9 +8,9 @@ class KettleX2pCli < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/ManeFunction/homebrew-tap/releases/download/kettle-x2p-cli-1.4.2"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "994068d48bfeaa662d3bce844b69e793ae634f57f14fca9be0c2ae9e77ab6d43"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "b784ebd606d26f62a5c9ceb0c1fd5aa631e70173f5ee7ecc48fab81fe78a7c7a"
+    root_url "https://github.com/ManeFunction/homebrew-tap/releases/download/kettle-x2p-cli-1.4.3"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "9b4307a54388fe0093e342d8f0813ec83b108d78f7193db3eaaace9c92bc121a"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "b687dd02db4e43938807a81b8d23026ff0f3ac4e07f6689390b9000228f680fe"
   end
 
   depends_on "python@3.12"
