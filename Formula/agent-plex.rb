@@ -8,9 +8,9 @@ class AgentPlex < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/ManeFunction/homebrew-tap/releases/download/agent-plex-1.1.0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "f379fef9ee88736caf19cf786fe220679fc1b3e470d2009e099c423c8229cfe9"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "7ec8e1b2be9d6cc24af3da88564882da044c4a668f8f9e2fd2b84c0fb9699b4a"
+    root_url "https://github.com/ManeFunction/homebrew-tap/releases/download/agent-plex-1.2.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "c684ba1735a7392d34ce8b846a8bccfecdc9518736f486c57d59325c0bb1a905"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "c204a3120917adcbc526c4666685dd2b202acde0f6af181d0c43298275025f3a"
   end
 
   depends_on "pydantic"
