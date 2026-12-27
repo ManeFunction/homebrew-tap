@@ -3,8 +3,8 @@ class KettleX2pCli < Formula
 
   desc "Local control of the Xiaomi Smart Kettle 2 Pro"
   homepage "https://github.com/ManeFunction/kettle-x2p-cli"
-  url "https://files.pythonhosted.org/packages/c9/74/de3ad8bb4b4f05da945f46462cdda66c4ffafd588e89b1bb18e85d03c77c/kettle_x2p_cli-1.4.3.tar.gz"
-  sha256 "1699255c94227fd27fbe696f83e4b17d5b1b538f5ca00d060f2308728733b175"
+  url "https://files.pythonhosted.org/packages/3a/cd/07af62fd15ede42d4bce5dda8bbe6f80c0c21056e791126aa54b5d2e3326/kettle_x2p_cli-1.4.4.tar.gz"
+  sha256 "aed911b10f05b6ed947cb4788cbfdfccfda5897ed61d9288c16f9ca4de7c6839"
   license "MIT"
 
   bottle do
